@@ -1,0 +1,21 @@
+{
+  "title": "Daily page digest",
+  "sources": [
+    {
+      "name": "GitHub Changelog",
+      "url": "https://github.blog/changelog/"
+    },
+    {
+      "name": "Hacker News front page",
+      "url": "https://news.ycombinator.com/"
+    },
+    {
+      "name": "Python Insider",
+      "url": "https://pythoninsider.blogspot.com/"
+    },
+    {
+      "name": "MDN blog",
+      "url": "https://developer.mozilla.org/en-US/blog/"
+    }
+  ]
+}
