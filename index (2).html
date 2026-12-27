@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily page digest</title>
+<meta name="description" content="What changed on the pages I follow, checked once a day." />
+<style>
+:root {
+  --bg:#0b0e13; --panel:#11161d; --line:rgba(255,255,255,.09); --text:#e8edf4;
+  --muted:#93a0b1; --accent:#5eead4; --warn:#fcd34d; --bad:#fca5a5; --good:#86efac;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:dark;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:var(--font); line-height:1.6; -webkit-font-smoothing:antialiased; }
+body::before { content:""; position:fixed; inset:0; pointer-events:none;
+  background:radial-gradient(48rem 26rem at 15% -10%, rgba(94,234,212,.09), transparent 60%); }
+.wrap { width:min(100% - 2.5rem, 820px); margin:0 auto; position:relative; }
+header { padding:clamp(2.5rem,8vh,4.5rem) 0 1.5rem; }
+h1 { font-size:clamp(1.9rem,5vw,2.7rem); letter-spacing:-.03em; margin:0 0 .5rem; line-height:1.05; }
+.stamp { font-family:var(--mono); font-size:.8rem; color:var(--muted); }
+.summary { display:flex; flex-wrap:wrap; gap:.4rem .9rem; margin:1.2rem 0 0; font-family:var(--mono); font-size:.76rem; color:var(--muted); }
+.summary span { padding:.2rem .6rem; border:1px solid var(--line); border-radius:999px; }
+.source { border-top:1px solid var(--line); padding:1.5rem 0; }
+.source-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:.6rem .9rem; }
+.source h2 { font-size:1.05rem; margin:0; letter-spacing:-.01em; }
+.source a { color:var(--muted); font-size:.8rem; text-decoration:none; font-family:var(--mono); }
+.source a:hover { color:var(--accent); }
+.state { font-family:var(--mono); font-size:.68rem; text-transform:uppercase; letter-spacing:.1em; padding:.15rem .5rem; border-radius:6px; border:1px solid var(--line); }
+.changed { color:var(--good); border-color:rgba(134,239,172,.35); }
+.unchanged { color:var(--muted); }
+.new { color:var(--accent); border-color:rgba(94,234,212,.35); }
+.error { color:var(--bad); border-color:rgba(252,165,165,.35); }
+.skipped { color:var(--warn); border-color:rgba(252,211,77,.35); }
+.note { color:var(--muted); font-size:.85rem; margin:.6rem 0 0; }
+.changes { margin:.8rem 0 0; padding:0; list-style:none; font-size:.88rem; }
+.changes li { padding:.28rem 0 .28rem 1.1rem; position:relative; color:var(--text); }
+.changes li::before { position:absolute; left:0; font-family:var(--mono); }
+.changes .add::before { content:"+"; color:var(--good); }
+.changes .del::before { content:"-"; color:var(--bad); }
+.changes .del { color:var(--muted); text-decoration:line-through; text-decoration-color:rgba(147,160,177,.5); }
+.more { color:var(--muted); font-size:.8rem; margin:.5rem 0 0; }
+footer { border-top:1px solid var(--line); margin-top:2rem; padding:1.5rem 0 2.5rem; font-size:.8rem; color:var(--muted); }
+footer code { font-family:var(--mono); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Daily page digest</h1>
+    <p class="stamp">checked 27 Dec 2026, 18:48 UTC</p>
+    <div class="summary"><span>4 sources</span><span>1 changed</span><span>0 failed</span></div>
+  </header>
+  <main>
+  <section class="source">
+    <div class="source-head">
+      <h2>GitHub Changelog</h2>
+      <span class="state unchanged">unchanged</span>
+      <a href="https://github.blog/changelog/">github.blog</a>
+    </div>
+    
+    
+    
+  </section>
+  <section class="source">
+    <div class="source-head">
+      <h2>Hacker News front page</h2>
+      <span class="state changed">changed</span>
+      <a href="https://news.ycombinator.com/">news.ycombinator.com</a>
+    </div>
+    
+    <ul class="changes"><li class="del">119 points by matthewmatthew 1 hour ago | 26 comments</li><li class="add">131 points by matthewmatthew 1 hour ago | 26 comments</li><li class="del">200 points by joshstrange 3 hours ago | 94 comments</li><li class="add">209 points by joshstrange 3 hours ago | 98 comments</li><li class="del">219 points by acossta 5 hours ago | 147 comments</li><li class="add">224 points by acossta 5 hours ago | 148 comments</li><li class="del">409 points by quantumauditlab 7 hours ago | 133 comments</li><li class="add">410 points by quantumauditlab 7 hours ago | 134 comments</li><li class="del">194 points by _mpn_ 4 hours ago | 24 comments</li><li class="add">199 points by _mpn_ 5 hours ago | 24 comments</li><li class="del">97 points by sebastian_z 3 hours ago | 41 comments</li><li class="add">98 points by sebastian_z 3 hours ago | 42 comments</li><li class="del">336 points by hjun1052 8 hours ago | 136 comments</li><li class="add">339 points by hjun1052 8 hours ago | 136 comments</li><li class="del">243 points by kugurerdem 10 hours ago | 69 comments</li><li class="add">246 points by kugurerdem 10 hours ago | 69 comments</li><li class="del">68 points by gigatexal 5 hours ago | 26 comments</li><li class="add">69 points by gigatexal 5 hours ago | 27 comments</li><li class="del">216 points by joddystreet 5 hours ago | 241 comments</li><li class="add">220 points by joddystreet 5 hours ago | 242 comments</li><li class="del">189 points by bryanrasmussen 7 hours ago | 88 comments</li><li class="add">191 points by bryanrasmussen 7 hours ago | 88 comments</li><li class="add">Tell HN: Dot refuses to run sudo, lies about reason</li><li class="add">4 points by emilfihlman 22 minutes ago | 1 comment</li><li class="add">18.</li><li class="del">398 points by DeepLogin 9 hours ago | 221 comments</li><li class="del">18.</li><li class="add">401 points by DeepLogin 9 hours ago | 221 comments</li><li class="add">19.</li><li class="del">102 points by NordStreamYacht 11 hours ago | 10 comments</li><li class="del">19.</li><li class="del">Windows 3.1 source code leaked (osnews.com)</li><li class="del">20 points by todsacerdoti 1 hour ago | 1 comment</li><li class="add">102 points by NordStreamYacht 11 hours ago | 11 comments</li><li class="del">181 points by gmays 14 hours ago | 313 comments</li><li class="add">181 points by gmays 15 hours ago | 315 comments</li><li class="add">Windows 3.1 source code leaked (osnews.com)</li><li class="add">21 points by todsacerdoti 1 hour ago | 1 comment</li><li class="add">22.</li><li class="del">22.</li></ul>
+    <p class="more">and 20 more lines</p>
+  </section>
+  <section class="source">
+    <div class="source-head">
+      <h2>Python Insider</h2>
+      <span class="state unchanged">unchanged</span>
+      <a href="https://pythoninsider.blogspot.com/">pythoninsider.blogspot.com</a>
+    </div>
+    
+    
+    
+  </section>
+  <section class="source">
+    <div class="source-head">
+      <h2>MDN blog</h2>
+      <span class="state unchanged">unchanged</span>
+      <a href="https://developer.mozilla.org/en-US/blog/">developer.mozilla.org</a>
+    </div>
+    
+    
+    
+  </section>
+  </main>
+  <footer>
+    One request per source per day. Snapshots live in <code>snapshots.json</code>; this page is rebuilt by the scheduled workflow.
+  </footer>
+</div>
+</body>
+</html>
